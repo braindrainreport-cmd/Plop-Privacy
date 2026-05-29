@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Plop</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap');
+
+  :root {
+    --bg: #0f0f0f;
+    --surface: #181818;
+    --border: #2a2a2a;
+    --text: #e8e8e8;
+    --muted: #888;
+    --accent: #c8f560;
+    --mono: 'DM Mono', monospace;
+    --sans: 'DM Sans', sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+    padding: 0 1.5rem;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 4rem 0 6rem;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .app-tag {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  h1 {
+    font-family: var(--mono);
+    font-size: clamp(1.6rem, 5vw, 2.2rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--text);
+  }
+
+  .meta {
+    margin-top: 0.75rem;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+
+  section {
+    margin-bottom: 2.5rem;
+  }
+
+  h2 {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: #ccc;
+  }
+
+  .pill {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 0.2em 0.6em;
+    border-radius: 2px;
+    margin-top: 1.5rem;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding-top: 2rem;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="app-tag">com.mooper.plop</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: May 2026</p>
+  </header>
+
+  <section>
+    <h2>Overview</h2>
+    <p>Plop is developed by Gorbin. This policy explains what data the app does and does not collect. The short version: Plop collects nothing.</p>
+  </section>
+
+  <section>
+    <h2>Data Collection</h2>
+    <p>Plop does not collect, store, or transmit any personal data. All macro configurations and settings are stored locally on your device only and never leave it.</p>
+  </section>
+
+  <section>
+    <h2>Accessibility Service</h2>
+    <p>Plop uses Android's Accessibility Service solely to simulate touch input on your device. It does not read, capture, record, or transmit the content of any other app or screen.</p>
+  </section>
+
+  <section>
+    <h2>In-App Purchases</h2>
+    <p>Purchases are processed entirely by Google Play. Plop does not handle, store, or have access to any payment information.</p>
+  </section>
+
+  <section>
+    <h2>Third Parties</h2>
+    <p>Plop does not use analytics, advertising SDKs, crash reporting services, or any third-party data services of any kind.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:braindrainreport@gmail.com">braindrainreport@gmail.com</a></p>
+    <span class="pill">No data collected · No tracking · Local only</span>
+  </section>
+
+  <footer>
+    Plop · com.mooper.plop · &copy; 2026 Gorbin
+  </footer>
+
+</div>
+</body>
+</html>
